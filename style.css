@@ -1,0 +1,77 @@
+/* * {
+  border: 1px solid red;
+} */
+body {
+  font-family: "Figtree", sans-serif;
+  background-color: hsl(47, 88%, 63%);
+}
+
+.container {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  min-height: 100vh;
+  padding: 18px;
+}
+
+.main-content {
+  max-width: 320px;
+  width: 100%;
+  background-color: white;
+  padding: 18px;
+  border-radius: 15px;
+  border: 1px solid black;
+  box-shadow: 8px 8px black;
+}
+
+.illustration {
+  display: block;
+  width: 100%;
+  height: auto;
+  border-radius: 15px;
+  margin-bottom: 20px;
+}
+
+.card-elements {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.idk {
+  width: fit-content;
+  padding: 4px 10px;
+  background-color: hsl(47, 88%, 63%);
+  font-weight: bold;
+  border-radius: 5px;
+}
+
+.card-heading {
+  color: black;
+  font-weight: bold;
+  text-decoration: none;
+  font-size: 1.5rem;
+}
+
+.card-heading:hover {
+  color: hsl(47, 88%, 63%);
+}
+
+.card-description {
+  color: hsl(0, 0%, 42%);
+  margin-bottom: 12px;
+}
+
+.author {
+  display: flex;
+  align-items: center;
+  gap: 16px;
+}
+
+.author-avatar {
+  width: 32px;
+}
+
+.author-name {
+  font-weight: bold;
+}
